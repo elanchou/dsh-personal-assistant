@@ -1,5 +1,7 @@
 # DSH Personal Assistant
 
+> **Moved.** This plugin now lives in [dsh-life-panels](https://github.com/elanchou/dsh-life-panels/tree/main/plugins/personal-assistant), and further changes happen there. This repository is kept for its history.
+
 A voice assistant plugin for DeepSeek Harness (DSH). Call a Telegram account and talk, or let the assistant call you when a task needs your answer or has finished. Whatever you ask for becomes a DSH session, tracked on a task board in the sidebar.
 
 ```
